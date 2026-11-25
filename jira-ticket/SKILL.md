@@ -1,7 +1,6 @@
 ---
 name: jira-ticket
-description: Write or create Jira tickets (stories, tasks, bugs) in my ticket format, a repo-tagged active-voice title, brief context and acceptance criteria, with dependencies between them linked. Use only for /jira-ticket.
-disable-model-invocation: true
+description: Write or create Jira tickets (stories, tasks, bugs) in my ticket format, a repo-tagged active-voice title, brief context and acceptance criteria, with dependencies between them linked. Use whenever writing a ticket's summary or description, including ticket files in a plan.
 ---
 
 # Jira ticket
@@ -42,18 +41,16 @@ No implementation detail that belongs in the code or the PR.
 
 - Each criterion is an observable outcome someone could check, not a step to perform.
 - Name the concrete thing: the principal, schema, command, file or behaviour.
-- Include what must not change when that's a real risk, for example "No other principal's grants on the schema change".
 - Keep the heading exactly `## Acceptance criteria:`.
 
 ## Creating it in Jira
 
 1. Read the epic or parent first to get the project key and to confirm it exists.
 2. Default the issue type to Story unless the user names another.
-3. Run `unslop` over the summary and description.
-4. Set the parent to the epic, and pass the description as Markdown.
-5. Read one created ticket back to confirm the parent was set.
-6. Link the dependencies, as below.
-7. Reply with each ticket's key, linked, and its title, and the links you made.
+3. Set the parent to the epic, and pass the description as Markdown.
+4. Read one created ticket back to confirm the parent was set.
+5. Link the dependencies, as below.
+6. Reply with each ticket's key, linked, and its title, and the links you made.
 
 ## Linking dependencies
 
